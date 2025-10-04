@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Call</title>
+  <meta http-equiv="refresh" content="1;url=tel:+919905916060" />
+  <style>
+    body { 
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+      display:flex; align-items:center; justify-content:center; height:100vh;
+      margin:0; background:#f9fafb;
+    }
+    .card {
+      text-align:center; padding:2rem; border-radius:12px;
+      background:#fff; box-shadow:0 6px 18px rgba(0,0,0,0.1);
+      max-width:400px;
+    }
+    h1 { margin-bottom:.5rem; font-size:1.25rem; }
+    p { color:#4a5568; margin-bottom:1rem; }
+    a.button {
+      background:#2563eb; color:#fff; text-decoration:none; 
+      padding:.6rem 1rem; border-radius:8px; font-weight:600;
+      display:inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Preparing call…</h1>
+    <p>If your device doesn't open the dialer automatically, tap below.</p>
+    <a href="tel:+919905916060" class="button">Tap to Call</a>
+  </div>
+
+  <script>
+    setTimeout(function(){
+      window.location.href = "tel:+919905916060";
+    }, 1000);
+  </script>
+</body>
+</html>
